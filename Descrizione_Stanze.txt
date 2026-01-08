@@ -1,0 +1,63 @@
+# ID: 0
+NOME: Cabina
+DESCRIZIONE: Apri gli occhi dopo una lunga notte di bevute con il tuo equipaggio, e ti ritrovi nel letto della tua cabina. C’è disordine ma non ti interessa (la vita dei pirati è questa!).
+DESCRIZIONE: Una lanterna appesa al soffitto emette una luce calda che illumina le pareti di legno.
+USCITA_EAST: Corridoio
+USCITA_WEST: Qui c’è il letto… Non mi sembra il caso di rimetterti a dormire!
+USCITA_SOUTH: Ecco la finestra… bel panorama!
+USCITA_NORTH: 
+
+# ID: 1
+NOME: Corridoio
+DESCRIZIONE: Il corridoio della nave scricchiola sotto i tuoi stivali. Il rumore delle onde che si infrangono sullo scafo riempie l'aria. 
+DESCRIZIONE: Guardando dritto c'è il bagno. A destra, una porta sbarrata conduce al Ponte, ma non si apre. Dietro di te, c'è la scala che porta verso la stiva.
+DESCRIZIONE: Al centro della stanza, un uomo sta lavorando con martello e chiodi: è il carpentiere.
+USCITA_WEST: Cabina
+USCITA_NORTH: Bagno
+USCITA_SOUTH: Stiva
+USCITA_EAST: Ponte
+
+# ID: 2
+NOME: Bagno
+DESCRIZIONE: Entri nel piccolo bagno della nave. L'odore di salsedine e sapone economico ti accoglie. 
+DESCRIZIONE: Ora mi sento più leggero.
+USCITA_SOUTH: Corridoio
+USCITA_NORTH: Qui puoi ammirare il WC in tutto il suo splendore... meglio tornare al lavoro.
+USCITA_EAST: C’è il muro.
+USCITA_WEST: C’è il muro.
+
+# ID: 3
+NOME: Stiva
+DESCRIZIONE: Scendi le scale e ti ritrovi nella stiva. L'oscurità è quasi totale, l'aria è densa e carica dell'odore di legno umido e rum.
+DESCRIZIONE: In fondo alla stanza noti delle casse aperte.
+USCITA_NORTH: Corridoio
+USCITA_EAST: Cambusa
+USCITA_WEST: Davanti a te si ergono possenti i cannoni della nave. Con un po’ di nostalgia per le vecchie scorribande li guardi sorridendo.
+USCITA_SOUTH:
+
+# ID: 4
+NOME: Cambusa
+DESCRIZIONE: Entri nella cambusa, dove la cuoca tiene le provviste. Scaffali carichi di alimenti si affollano sulle pareti.
+DESCRIZIONE: Noti subito il buon cibo preparato dalla cuoca, ma lei ti vieta di abbuffarti e ti fa scegliere solo una pietanza.
+USCITA_WEST: Stiva
+USCITA_NORTH: Ponte
+USCITA_EAST: C’è il frigo. Un po’ d’acqua mi farebbe bene.
+USCITA_SOUTH: 
+
+# ID: 5
+NOME: Ponte
+DESCRIZIONE: L'aria fresca ti colpisce in faccia mentre metti piede sul ponte. Il sole è alto nel cielo.
+DESCRIZIONE: Mentre cammini, vedi una scimmia con un ago in mano... è proprio quello che stavi cercando!
+USCITA_SOUTH: Cambusa
+USCITA_WEST: Corridoio
+USCITA_NORTH: Timone
+USCITA_EAST: Ti affacci e quasi rischi l’equilibrio… Meglio allontanarsi da qui, non è il momento adatto per farsi un bagno forzato!
+
+# ID: 6
+NOME: Timone
+DESCRIZIONE: Sali verso il timone, il cuore pulsante della navigazione. Da qui la vista dell'oceano è infinita. 
+DESCRIZIONE: Una strana nebbia aleggia intorno alla ruota del timone, e una figura eterea sembra attendere le tue mosse: è lo Spirito del Mare.
+USCITA_SOUTH: Ponte
+USCITA_WEST: L'orizzonte sembra chiamarti, ma la nave deve essere riparata prima.
+USCITA_NORTH:
+USCITA_EAST:
